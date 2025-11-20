@@ -1,0 +1,37 @@
+.circle-red {
+  width: 10px;
+  height: 10px;
+  background-color: red;
+  border-radius: 50%;
+}
+.circle-green {
+  width: 10px;
+  height: 10px;
+  background-color: green;
+  border-radius: 50%;
+}
+
+.svg {
+  width: 10px;
+  height: 10px;
+}
+
+img {
+  width: 10px;
+  height: 10px;
+}
+
+div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+}
+
+.table-row {
+  display: flex;
+}
